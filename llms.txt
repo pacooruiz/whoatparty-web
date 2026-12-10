@@ -11,7 +11,7 @@ Web: https://whoatparty.com/ · Idioma: español · Contacto: info@whoatparty.co
 - **Ver a dónde van sus amigos y otras personas:** si son amigos en la app o la otra persona tiene el perfil público.
 - **Promociones:** copas, entradas y listas de los locales en un solo sitio, con avisos en el móvil de los locales que sigue.
 - **Privacidad:** cada persona elige quién ve a dónde va: nadie (privado, la opción por defecto; solo cuenta de forma anónima en el total), solo sus amigos o cualquiera (público). La edad y el sexo nunca se muestran en el perfil; solo sirven para los filtros y para estadísticas anónimas.
-- **Cuenta:** se puede entrar con correo y contraseña, con Google, con Facebook o, en iPhone, con Apple, y borrar la cuenta en cualquier momento desde Ajustes.
+- **Cuenta:** se puede entrar con correo y contraseña, con Google o, en iPhone, con Apple, y borrar la cuenta en cualquier momento desde Ajustes.
 
 ## Qué ofrece a los locales (discotecas y pubs)
 
