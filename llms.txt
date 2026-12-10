@@ -1,0 +1,27 @@
+# WhoAtParty
+
+> WhoAtParty es una app móvil para salir de fiesta en España. Muestra cuánta gente se ha apuntado esta noche a cada discoteca y pub de tu ciudad, a dónde van tus amigos y las promociones de los locales. Es solo para mayores de 18 años. Los locales la usan para ganar visibilidad, publicar promociones y saber cuánta gente piensa ir.
+
+Web: https://whoatparty.com/ · Idioma: español · Contacto: info@whoatparty.com (protección de datos: rgpd@whoatparty.com)
+
+## Qué puede hacer quien usa la app
+
+- **Ver dónde está el ambiente:** cuánta gente se ha apuntado esta noche a cada discoteca y pub de su ciudad, con filtros por edad y por sexo.
+- **Apuntarse a un local:** al apuntarse, sus amigos ven a dónde va.
+- **Ver a dónde van sus amigos y otras personas:** si son amigos en la app o la otra persona tiene el perfil público.
+- **Promociones:** copas, entradas y listas de los locales en un solo sitio, con avisos en el móvil de los locales que sigue.
+- **Privacidad:** cada persona elige quién ve a dónde va: nadie (privado, la opción por defecto; solo cuenta de forma anónima en el total), solo sus amigos o cualquiera (público). La edad y el sexo nunca se muestran en el perfil; solo sirven para los filtros y para estadísticas anónimas.
+- **Cuenta:** se puede entrar con correo y contraseña, con Google, con Facebook o, en iPhone, con Apple, y borrar la cuenta en cualquier momento desde Ajustes.
+
+## Qué ofrece a los locales (discotecas y pubs)
+
+- Aparecer en la lista de su ciudad con logo, foto de portada, dirección y horario; cuanta más gente se apunta, más arriba sale.
+- Publicar promociones con imagen y fecha de fin; quien sigue el local recibe un aviso.
+- Saber cuántas personas se han apuntado para esa noche, para preparar barra, personal y puerta.
+- Para dar de alta un local hay que escribir desde el formulario de contacto de la web: https://whoatparty.com/#contacto
+
+## Páginas
+
+- [Inicio](https://whoatparty.com/): presentación de la app para usuarios y para locales, preguntas frecuentes (https://whoatparty.com/#preguntas) y formulario de contacto.
+- [Política de privacidad](https://whoatparty.com/privacidad.md): qué datos trata la app, para qué, cuánto tiempo y cómo ejercer los derechos (RGPD). Versión web: https://whoatparty.com/privacidad.html
+- [Términos y condiciones de uso](https://whoatparty.com/terminos.md): condiciones para usar la app. Versión web: https://whoatparty.com/terminos.html

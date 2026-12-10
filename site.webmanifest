@@ -1,0 +1,14 @@
+{
+  "name": "WhoAtParty",
+  "short_name": "WhoAtParty",
+  "description": "Descubre dónde hay ambiente esta noche, a dónde van tus amigos y las promociones de los locales.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0B0B10",
+  "theme_color": "#0B0B10",
+  "icons": [
+    { "src": "img/icono.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/favicon.png", "sizes": "64x64", "type": "image/png" }
+  ]
+}
