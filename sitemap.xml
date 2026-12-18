@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://whoatparty.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/" />
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://whoatparty.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/" />
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://whoatparty.com/locales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/locales.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/venues.html" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whoatparty.com/en/venues.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/locales.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/venues.html" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whoatparty.com/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/privacidad.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/privacy.html" />
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://whoatparty.com/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/privacidad.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/privacy.html" />
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://whoatparty.com/terminos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/terminos.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/terms.html" />
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://whoatparty.com/en/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/terminos.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/terms.html" />
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.3</priority>
+  </url>
+</urlset>

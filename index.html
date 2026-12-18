@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>WhoAtParty: descubre dónde hay ambiente esta noche</title>
+  <meta name="description" content="App para salir de fiesta: mira cuánta gente va esta noche a cada discoteca y pub de tu ciudad, a dónde van tus amigos y las promociones de los locales.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://whoatparty.com/">
+  <link rel="alternate" hreflang="es" href="https://whoatparty.com/">
+  <link rel="alternate" hreflang="en" href="https://whoatparty.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://whoatparty.com/">
+  <meta name="theme-color" content="#0B0B10">
+  <meta name="application-name" content="WhoAtParty">
+  <meta name="apple-mobile-web-app-title" content="WhoAtParty">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Instagram, X, LinkedIn…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WhoAtParty">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:url" content="https://whoatparty.com/">
+  <meta property="og:title" content="WhoAtParty: descubre dónde hay ambiente esta noche">
+  <meta property="og:description" content="Mira cuánta gente va esta noche a cada discoteca y pub de tu ciudad, a dónde van tus amigos y quién más sale.">
+  <meta property="og:image" content="https://whoatparty.com/img/compartir.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WhoAtParty: descubre dónde hay ambiente esta noche, con capturas de la app">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WhoAtParty: descubre dónde hay ambiente esta noche">
+  <meta name="twitter:description" content="Mira cuánta gente va esta noche a cada discoteca y pub de tu ciudad, a dónde van tus amigos y quién más sale.">
+  <meta name="twitter:image" content="https://whoatparty.com/img/compartir.png">
+  <meta name="twitter:image:alt" content="WhoAtParty: descubre dónde hay ambiente esta noche, con capturas de la app">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icono.png">
+  <link rel="manifest" href="site.webmanifest">
+  <!-- Resumen del sitio para asistentes de IA (https://llmstxt.org) -->
+  <link rel="alternate" type="text/markdown" href="llms.txt" title="WhoAtParty para LLMs">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Datos estructurados (schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://whoatparty.com/#organizacion",
+        "name": "WhoAtParty",
+        "url": "https://whoatparty.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://whoatparty.com/img/icono.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "info@whoatparty.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "info@whoatparty.com",
+            "availableLanguage": ["es", "en"]
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://whoatparty.com/#web",
+        "url": "https://whoatparty.com/",
+        "name": "WhoAtParty",
+        "inLanguage": ["es-ES", "en"],
+        "publisher": {
+          "@id": "https://whoatparty.com/#organizacion"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://whoatparty.com/#app",
+        "name": "WhoAtParty",
+        "applicationCategory": "SocialNetworkingApplication",
+        "operatingSystem": "iOS, Android",
+        "description": "App para salir de fiesta: cuánta gente va esta noche a cada discoteca y pub de tu ciudad, a dónde van tus amigos y las promociones de los locales. Solo para mayores de 18 años.",
+        "inLanguage": "es",
+        "countriesSupported": "ES",
+        "contentRating": "18+",
+        "image": "https://whoatparty.com/img/compartir.png",
+        "screenshot": [
+          "https://whoatparty.com/img/app-inicio.jpg",
+          "https://whoatparty.com/img/app-asistentes.jpg",
+          "https://whoatparty.com/img/app-promociones.jpg"
+        ],
+        "featureList": [
+          "Cuánta gente va esta noche a cada discoteca y pub, con filtros por edad y sexo",
+          "A dónde van tus amigos",
+          "Promociones de los locales con avisos en el móvil",
+          "Perfil público, solo para amigos o privado"
+        ],
+        "publisher": {
+          "@id": "https://whoatparty.com/#organizacion"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://whoatparty.com/#pagina",
+        "url": "https://whoatparty.com/",
+        "name": "WhoAtParty: descubre dónde hay ambiente esta noche",
+        "inLanguage": "es-ES",
+        "isPartOf": {
+          "@id": "https://whoatparty.com/#web"
+        },
+        "about": {
+          "@id": "https://whoatparty.com/#app"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://whoatparty.com/img/compartir.png",
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://whoatparty.com/#preguntas",
+        "isPartOf": {
+          "@id": "https://whoatparty.com/#pagina"
+        },
+        "inLanguage": "es-ES",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es WhoAtParty?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una app para salir de fiesta. Te dice cuánta gente se ha apuntado esta noche a cada discoteca y pub de tu ciudad, a dónde van tus amigos y qué promociones tienen los locales, para que decidas a dónde ir antes de salir de casa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo sé a dónde van mis amigos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cuando alguien se apunta a un local para esta noche, sus amigos en la app lo ven. Si una persona tiene el perfil público, cualquiera puede ver a dónde va."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Quién puede ver a dónde voy yo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tú decides. Con la opción privada, que es la que viene por defecto, nadie ve a dónde vas y solo cuentas de forma anónima en el total de gente del local. Con «solo amigos», lo ven tus amigos. Con la opción pública, cualquier usuario."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Se ven mi edad o mi sexo en mi perfil?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Son opcionales y nunca salen en tu perfil: solo sirven para que puedas filtrar por edad o por sexo cuánta gente va a cada local, y puedes borrarlos cuando quieras."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Desde qué edad se puede usar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WhoAtParty es solo para mayores de 18 años."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tengo una discoteca o un pub. ¿Cómo aparezco en WhoAtParty?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Escríbenos desde el formulario de la página para locales. Tu local saldrá en la lista de tu ciudad con su logo, foto, dirección y horario, podrás publicar promociones y verás cuánta gente piensa ir esta noche."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo borro mi cuenta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Desde Ajustes, en la app, cuando quieras. Borramos tu perfil, tu foto, tus amigos y tu asistencia en un plazo máximo de 30 días."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="topbar topbar--home">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#inicio" aria-label="WhoAtParty, inicio">
+        <img src="img/logo.png" alt="" width="28" height="28">
+        <span>WhoAtParty</span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a class="nav__primary" href="locales.html">Para locales</a>
+        <a class="nav__language" href="en/" lang="en" hreflang="en" aria-label="View this page in English">EN</a>
+      </nav>
+      <a class="btn btn--small btn--ghost" href="#descargar">Bájate la app</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1>Descubre dónde sale esta noche <em>quien te gusta</em></h1>
+          <p class="lead">Mira dónde está el ambiente, a dónde van tus amigos y, ya puestos, a dónde va ese chico o esa chica. Apúntate tú también: a lo mejor es a ti a quien están buscando.</p>
+          <div class="stores" id="descargar">
+            <a class="store" data-store="ios" href="#descargar" rel="noopener">
+              <img src="img/apple.svg" alt="" width="26" height="26" class="store__icon store__icon--apple">
+              <span><small>Descárgalo en el</small>App Store</span>
+            </a>
+            <a class="store" data-store="android" href="#descargar" rel="noopener">
+              <svg class="store__icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                <polygon points="3,2 3,22 13,12" fill="#2196F3"/>
+                <polygon points="3,2 16.5,9.6 13,12" fill="#2EE59D"/>
+                <polygon points="3,22 13,12 16.5,14.4" fill="#FF5C7A"/>
+                <polygon points="16.5,9.6 21,12 16.5,14.4 13,12" fill="#FFC83D"/>
+              </svg>
+              <span><small>Disponible en</small>Google Play</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero__phones" aria-hidden="true">
+          <div class="hero__phone">
+            <span class="sticker"><b>248</b> personas van hoy</span>
+            <div class="phone"><img src="img/app-inicio.jpg" alt="" width="500" height="1083"></div>
+          </div>
+          <div class="hero__phone">
+            <div class="phone"><img src="img/app-asistentes.jpg" alt="" width="500" height="1083"></div>
+            <span class="sticker sticker--pink">Carlota y 2 amigos más</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Para usuarios -->
+    <section class="section" id="para-ti" aria-labelledby="para-ti-titulo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="tag"><b>22:00</b> para ti</p>
+            <h2 id="para-ti-titulo">Las casualidades <em>se preparan.</em></h2>
+          </div>
+          <p class="section__lead">Se acabó dar vueltas de bar en bar esperando coincidir por suerte. Antes de salir de casa ya sabes dónde está la gente. Y quién.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="card__num" aria-hidden="true">01</span>
+            <h3>Dónde está la fiesta</h3>
+            <p>Cuánta gente se ha apuntado esta noche a cada discoteca y pub de tu ciudad. Filtra por edad o por sexo y sal a tiro hecho.</p>
+          </article>
+          <article class="card">
+            <span class="card__num" aria-hidden="true">02</span>
+            <h3>Dónde va quien te gusta</h3>
+            <p>Ese chico o esa chica que no te quitas de la cabeza, ¿sale hoy? Si sois amigos en la app o tiene el perfil público, sabrás a dónde va. Lo demás ya es cosa tuya.</p>
+          </article>
+          <article class="card">
+            <span class="card__num" aria-hidden="true">03</span>
+            <h3>Dónde están los tuyos</h3>
+            <p>Los de la uni, los del fútbol, los del curro. Y no vuelvas a oír eso de «pues nosotros estamos en otro sitio».</p>
+          </article>
+          <article class="card">
+            <span class="card__num" aria-hidden="true">04</span>
+            <h3>Que la primera ronda salga más barata</h3>
+            <p>Copas, entradas y listas de los locales, todo junto. Activa los avisos de tus sitios y no se te escapa ninguna.</p>
+          </article>
+          <article class="card">
+            <span class="card__num" aria-hidden="true">05</span>
+            <h3>¿Prefieres que no te encuentren?</h3>
+            <p>Perfil público, privado o solo para amigos. Tu edad y tu sexo nunca salen en él: solo sirven para los filtros.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promociones -->
+    <section class="section section--promos" id="promociones" aria-labelledby="promociones-titulo">
+      <div class="wrap promos">
+        <div class="promos__phone">
+          <div class="phone phone--solo"><img src="img/app-promociones.jpg" alt="Pantalla de promociones de WhoAtParty con ofertas de discotecas de Madrid" width="500" height="1083" loading="lazy"></div>
+          <span class="sticker" aria-hidden="true">Termina mañana a las 1:30</span>
+        </div>
+        <div class="promos__text">
+          <p class="tag"><b>23:30</b> promos</p>
+          <h2 id="promociones-titulo">Todas las ofertas de la noche, <em>en un sitio.</em></h2>
+          <p class="section__lead">Copas, entradas, listas y reservados de los locales de tu ciudad, con la fecha en la que acaban.</p>
+          <ul class="ticks">
+            <li>2x1, entrada gratis con lista, chupitos por tu cumple…</li>
+            <li>Activa la campana de tus locales favoritos y te avisamos en cuanto publiquen una.</li>
+            <li>Mándasela a tu grupo en un toque y decidid juntos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="section" id="preguntas" aria-labelledby="preguntas-titulo">
+      <div class="wrap faq">
+        <div>
+          <p class="tag"><b>01:00</b> dudas</p>
+          <h2 id="preguntas-titulo">Lo que todo el mundo <em>pregunta.</em></h2>
+        </div>
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>¿Qué es WhoAtParty?</summary>
+            <p>Una app para salir de fiesta. Te dice cuánta gente se ha apuntado esta noche a cada discoteca y pub de tu ciudad, a dónde van tus amigos y qué promociones tienen los locales, para que decidas a dónde ir antes de salir de casa.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Cómo sé a dónde van mis amigos?</summary>
+            <p>Cuando alguien se apunta a un local para esta noche, sus amigos en la app lo ven. Si una persona tiene el perfil público, cualquiera puede ver a dónde va.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Quién puede ver a dónde voy yo?</summary>
+            <p>Tú decides. Con la opción privada, que es la que viene por defecto, nadie ve a dónde vas y solo cuentas de forma anónima en el total de gente del local. Con «solo amigos», lo ven tus amigos. Con la opción pública, cualquier usuario.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Se ven mi edad o mi sexo en mi perfil?</summary>
+            <p>No. Son opcionales y nunca salen en tu perfil: solo sirven para que puedas filtrar por edad o por sexo cuánta gente va a cada local, y puedes borrarlos cuando quieras.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Desde qué edad se puede usar?</summary>
+            <p>WhoAtParty es solo para mayores de 18 años.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Tengo una discoteca o un pub. ¿Cómo aparezco en WhoAtParty?</summary>
+            <p>Escríbenos desde el formulario de la <a href="locales.html#contacto">página para locales</a>. Tu local saldrá en la lista de tu ciudad con su logo, foto, dirección y horario, podrás publicar promociones y verás cuánta gente piensa ir esta noche.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Cómo borro mi cuenta?</summary>
+            <p>Desde Ajustes, en la app, cuando quieras. Borramos tu perfil, tu foto, tus amigos y tu asistencia en un plazo máximo de 30 días.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="brand" href="#inicio" aria-label="WhoAtParty, inicio">
+        <img src="img/logo.png" alt="" width="28" height="28">
+        <span>WhoAtParty</span>
+      </a>
+      <nav class="footer__links" aria-label="Enlaces del pie">
+        <a href="#para-ti">Para ti</a>
+        <a href="locales.html">Para locales</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="mailto:info@whoatparty.com">Contacto</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="terminos.html">Términos</a>
+        <a href="en/" lang="en" hreflang="en">English</a>
+      </nav>
+      <p class="footer__big" aria-hidden="true">who<em>at</em>party</p>
+      <p class="footer__copy"><span>© <span id="year">2026</span> WhoAtParty</span><span>hecho de noche, para la noche</span></p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
