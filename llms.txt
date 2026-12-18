@@ -26,6 +26,7 @@ Web: https://whoatparty.com/ · Idiomas: español e inglés (https://whoatparty.
 - [Para locales](https://whoatparty.com/locales.html): qué ofrece a discotecas y pubs, y formulario de contacto.
 - [Política de privacidad](https://whoatparty.com/privacidad.md): qué datos trata la app, para qué, cuánto tiempo y cómo ejercer los derechos (RGPD). Versión web: https://whoatparty.com/privacidad.html
 - [Términos y condiciones de uso](https://whoatparty.com/terminos.md): condiciones para usar la app. Versión web: https://whoatparty.com/terminos.html
+- [Eliminar tu cuenta](https://whoatparty.com/eliminar-cuenta.html): cómo borrar la cuenta y los datos desde la app o por correo.
 
 ## English pages
 
@@ -33,3 +34,4 @@ Web: https://whoatparty.com/ · Idiomas: español e inglés (https://whoatparty.
 - [For venues](https://whoatparty.com/en/venues.html): information for clubs and pubs, plus the contact form.
 - [Privacy Policy](https://whoatparty.com/en/privacy.md): English Markdown version. Web version: https://whoatparty.com/en/privacy.html
 - [Terms and Conditions of Use](https://whoatparty.com/en/terms.md): English Markdown version. Web version: https://whoatparty.com/en/terms.html
+- [Delete your account](https://whoatparty.com/en/delete-account.html): how to delete your account and data in the app or by email.

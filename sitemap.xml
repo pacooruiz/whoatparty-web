@@ -52,4 +52,18 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://whoatparty.com/eliminar-cuenta.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/eliminar-cuenta.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/delete-account.html" />
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://whoatparty.com/en/delete-account.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://whoatparty.com/eliminar-cuenta.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoatparty.com/en/delete-account.html" />
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
